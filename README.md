@@ -69,7 +69,7 @@ vision-ai-project/
 Clone o repositório e entre na pasta:
 
 ```bash
-git clone https://github.com/Monthaine/vision-ai-project.git
+git clone https://github.com/IagoMontanhini/vision-ai-project.git
 cd vision-ai-project
 ```
 
