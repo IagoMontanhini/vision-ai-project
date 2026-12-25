@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e segredos
+.env
+.envrc
+
+# Pesos de modelos (baixados automaticamente na primeira execução)
+*.pt
+
+# Imagens pessoais de teste e resultados gerados
+imagens/*
+!imagens/.gitkeep
+resultados/*
+!resultados/.gitkeep
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
